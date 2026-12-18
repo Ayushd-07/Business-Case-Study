@@ -1,7 +1,5 @@
 <div align="center">
-
-<img src="Practical_Project/files/Assets/Logo.png" alt="SkyRoutes Airlines Logo" width="120">
-
+       
 # SkyRoutes Airlines
 
 ## Route Profitability Analysis & Dashboard
