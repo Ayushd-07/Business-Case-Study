@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Assets/Logo.png" alt="SkyRoutes Airlines Logo" width="120">
+<img src="Practical_Project/files/Assets/Logo.png" alt="SkyRoutes Airlines Logo" width="120">
 
 # SkyRoutes Airlines
 
