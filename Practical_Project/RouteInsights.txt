@@ -1,0 +1,6 @@
+1. Across 360 flights in 2026, SkyRoutes Airlines generated ₹922.12M in total revenue against ₹867.57M in operational costs, resulting in a net profit of ₹54.55M.
+2. Short- and medium-haul international routes BOM-DXB (₹44.15M) and BOM-SIN (₹32.39M) are the most profitable overall, while BOM-SIN also achieves the highest average profit per flight (₹1.54M).
+3. BOM-LHR (avg loss -₹9.02M/flight) and MAA-CCU (avg loss -₹0.19M/flight) are the only loss-making routes, largely driven by low seat occupancy of 60.62% and 61.13% respectively.
+4. DEL-LHR generates the highest revenue per minute (₹24,787.31/min) and strong occupancy (83.50%), yet delivers a modest net profit (₹8.63M total) due to very high widebody operational costs.
+5. Domestic routes are significantly more stable and profitable, contributing ₹51.34M (94% of total profit) across 233 flights, compared to ₹3.22M from 127 international flights.
+6. Monthly profitability peaks sharply in May (₹21.78M) and March (₹12.74M), while July (-₹3.73M), August (-₹3.69M), and December (-₹0.99M) record net losses; overall seat occupancy stands at 79.3% (59,332 of 74,818 seats).
